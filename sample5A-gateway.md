@@ -1,5 +1,3 @@
-# sample5A gateway
-
 This gateway processes the file examples/input/sample5.csv file (from an Aberdeen data source) to extract just Local Business.
 
 Only fields related to Bussiness Entities (BE) are extracted. 
