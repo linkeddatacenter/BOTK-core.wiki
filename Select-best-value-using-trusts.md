@@ -79,3 +79,12 @@ Obtaining following solutions:
 | <http://exemple.com/company1> | schema:legalName | Company 1 legal name 3 |
 | <http://exemple.com/company2> | schema:legalName | Company 2 legal name 3 |
 
+Note that projection
+```
+SELECT ?s ?p ( SAMPLE(?o) AS ?selectedValue) WHERE {
+ ...
+} GROUP BY ?s ?p
+```
+Selects a random value form a list of equally trusted values.
+
+**N.B. could be optimized?**
