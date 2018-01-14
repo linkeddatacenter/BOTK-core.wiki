@@ -55,6 +55,7 @@ SELECT ?s ?p ( SAMPLE(?o) AS ?selectedValue) WHERE {
   ?g :trust ?trust
   FILTER (?trust >= ?maxTrust)
   
+  # this calculates the max trust available in triples with a property with a cardinality <= 1
   {
     SELECT ?s ?p ( MAX(?trust) as ?maxTrust) WHERE {
     
